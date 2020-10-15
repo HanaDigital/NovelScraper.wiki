@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="100%" src="https://user-images.githubusercontent.com/41040912/95695886-f5becc00-0c49-11eb-9f01-15d2b4e70b1c.png">
+</p>
+
 ## CONTRIBUTE
 
 Contributing to this project is very straight forward. This is a step-by-step guide on how to add a source to the app.
