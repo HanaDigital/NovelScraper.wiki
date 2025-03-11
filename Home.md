@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  	<a href="https://github.com/HanaDigital/NovelScraper/releases"><img width="200" src="https://user-images.githubusercontent.com/41040912/95695097-80053100-0c46-11eb-8393-2f97d5f1e63c.png"></a>
-	<a href="https://github.com/HanaDigital/NovelScraper/releases"><img width="200" src="https://user-images.githubusercontent.com/41040912/95696675-218f8100-0c4d-11eb-82b9-cddddbe94758.png"></a>
+  	<a href="https://github.com/HanaDigital/NovelScraper/releases"><img width="200" src="https://user-images.githubusercontent.com/41040912/95695097-80053100-0c46-11eb-8393-2f97d5f1e63c.png" alt="Windows"></a>
+	<a href="https://github.com/HanaDigital/NovelScraper/releases"><img width="200" src="https://github.com/user-attachments/assets/569b3f75-2642-4ece-a6d9-fbb0b8c73149" alt="MacOS"></a>
+	<a href="https://github.com/HanaDigital/NovelScraper/releases"><img width="200" src="https://user-images.githubusercontent.com/41040912/95696675-218f8100-0c4d-11eb-82b9-cddddbe94758.png" alt="Linux"></a>
 </p>
 
 ---
@@ -28,16 +29,15 @@
 
 ## ABOUT
 
-_Download translated web/light novels from a list of pirate sites._  
+
+Download and update translated web/light novels from a list of sites.
 List of supported sites:
+-	[NovelFull](https://novelfull.com/)
+-   [NovelBin](https://novelbin.com/)
+-   [Novgo](https://novgo.co)
 
--   [NovelFull](https://novelfull.com/)
--   [BoxNovel](https://boxnovel.com/)
--   [ReadLightNovel](https://www.readlightnovel.org/)
--   [~~NovelPlanet~~](https://novelplanet.com/) _offline_
-
-Author: _dr-nyt_  
-Version: _2.0.0_
+Author: [@dr-nyt](https://github.com/dr-nyt)
+Contributors: [@webdagger](https://github.com/webdagger), [@jiskim](https://github.com/jiskim)
 
 ## FEATURES
 
@@ -48,7 +48,8 @@ Version: _2.0.0_
 
 ## CONTRIBUTE
 
-Contributing to this project is very straight forward. There is a step-by-step guide on how to add a source to the app.  
+Contributing to this project is very straight forward. There is a step-by-step guide on how to add a source to the app.
+
 You can find the contribution guide [here](https://github.com/HanaDigital/NovelScraper/wiki/Contribution-Guide).
 
 ## ATTRIBUTION
@@ -78,4 +79,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
